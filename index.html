@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Princess | Inicio</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- Phosphor Icons for high-end look -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <!-- Leaflet Map Integration for Custom Logo Marker -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  
+  <!-- Interactive Background Canvas -->
+  <canvas id="interactive-bg"></canvas>
+
+  <!-- Navigation -->
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo-container">
+        <img src="https://i.ibb.co/WpfXn671/unnamed.jpg" alt="Clínica Princess Logo" class="main-logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="especialidades.html">Especialidades</a></li>
+        <li><a href="especialistas.html">Especialistas</a></li>
+        <li><a href="contacto.html" class="btn-primary">Agendar Cita</a></li>
+      </ul>
+      <button class="mobile-menu-btn"><i class="ph ph-list"></i></button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">Atención de Primera 🌟</span>
+      <h1 class="main-title">Expertos en <br> <span class="gradient-text animated-gradient">Tu Salud y Bienestar</span></h1>
+      <p class="subtitle">Especialidades médicas y ultrasonidos con equipos de última tecnología en La Chorrera.</p>
+      
+      <!-- Google Reviews Highlight -->
+      <div class="google-reviews-badge">
+        <div class="stars">
+          <i class="ph-fill ph-star"></i>
+          <i class="ph-fill ph-star"></i>
+          <i class="ph-fill ph-star"></i>
+          <i class="ph-fill ph-star"></i>
+          <i class="ph-fill ph-star-half"></i>
+        </div>
+        <div class="review-text">
+          <strong>4.9/5.0</strong> (849 opiniones en Google)
+        </div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo" class="g-logo">
+      </div>
+
+      <div class="hero-actions">
+        <a href="#formulario" class="btn-primary large">Agenda tu Cita Hoy</a>
+        <a href="#servicios" class="btn-outline large">Ver Especialidades</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Moving Banner (Marquee) -->
+  <div class="marquee-container">
+    <div class="marquee-content">
+      <span>Ginecología</span> • <span>Pediatría</span> • <span>Ultrasonidos</span> • <span>Medicina General</span> • <span>Ecos</span> • <span>Laboratorios</span> • <span>Rayos X</span> • <span>Colposcopía</span> • <span>Biopsia</span> • 
+      <!-- Duplicate for infinite effect -->
+      <span>Ginecología</span> • <span>Pediatría</span> • <span>Ultrasonidos</span> • <span>Medicina General</span> • <span>Ecos</span> • <span>Laboratorios</span> • <span>Rayos X</span> • <span>Colposcopía</span> • <span>Biopsia</span> • 
+    </div>
+  </div>
+
+  <!-- Especialistas Section -->
+  <section id="especialistas" class="section">
+    <div class="container">
+      <h2 class="section-title text-center">Nuestros <span class="gradient-text">Especialistas</span></h2>
+      <p class="section-subtitle text-center">Contamos con un equipo médico altamente calificado para ti y tu familia.</p>
+      
+      <div class="grid-3">
+        <!-- Especialista Card 1 -->
+        <div class="glass-card specialist-card">
+          <div class="specialist-avatar maria-avatar"></div>
+          <h3>Dra. María Rodríguez</h3>
+          <p class="spec-role">Ginecóloga Obstetra</p>
+          <p class="spec-desc">Especialista en control prenatal, ecocardiogramas y colposcopía.</p>
+          <a href="#" class="btn-text">Ver Perfil <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Especialista Card 2 -->
+        <div class="glass-card specialist-card">
+          <div class="specialist-avatar carlos-avatar"></div>
+          <h3>Dr. Carlos Fuentes</h3>
+          <p class="spec-role">Pediatra</p>
+          <p class="spec-desc">Atención integral desde recién nacidos hasta adolescentes.</p>
+          <a href="#" class="btn-text">Ver Perfil <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Especialista Card 3 -->
+        <div class="glass-card specialist-card">
+          <div class="specialist-avatar ana-avatar"></div>
+          <h3>Dra. Ana Batista</h3>
+          <p class="spec-role">Radióloga</p>
+          <p class="spec-desc">Especialista en diagnóstico por imágenes y ultrasonidos médicos.</p>
+          <a href="#" class="btn-text">Ver Perfil <i class="ph ph-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios Section -->
+  <section id="testimonios" class="section dark-section">
+    <div class="container">
+      <h2 class="section-title text-center">Historias que <span class="gradient-text">Inspiran</span></h2>
+      <p class="section-subtitle text-center">Lo que dicen nuestros pacientes tras su visita en La Chorrera.</p>
+      
+      <div class="grid-2">
+        <div class="glass-card testimonial-card">
+          <div class="test-header">
+            <div class="stars">★★★★★</div>
+            <div class="test-date">Hace 2 días</div>
+          </div>
+          <p class="test-body">"Excelente atención, la doctora fue muy amable y el equipo de ultrasonido es de última tecnología. Mil gracias a la Clínica Princess."</p>
+          <div class="test-author">
+            <div class="author-img">LJ</div>
+            <div>
+              <h4>Laura Jiménez</h4>
+              <span>Opinión en Google</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="glass-card testimonial-card">
+          <div class="test-header">
+            <div class="stars">★★★★★</div>
+            <div class="test-date">Hace 1 semana</div>
+          </div>
+          <p class="test-body">"El trato al paciente es inmejorable. Resultados rápidos y doctores muy profesionales. Recomendados 100% para especialidades médicas."</p>
+          <div class="test-author">
+            <div class="author-img">MR</div>
+            <div>
+              <h4>Martín Ríos</h4>
+              <span>Opinión en Google</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario y Contacto Section -->
+  <section id="formulario" class="section">
+    <div class="container form-container">
+      <div class="contact-info glass-card">
+        <h2>Ponte en contacto</h2>
+        <p>Estamos ubicados en La Chorrera, Provincia de Panamá Oeste. Llámanos o escríbenos para agendar.</p>
+        
+        <div class="info-item">
+          <i class="ph ph-map-pin"></i>
+          <div>
+            <strong>Dirección</strong>
+            <p>123456, Provincia de Panamá Oeste</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="ph ph-phone"></i>
+          <div>
+            <strong>Teléfonos</strong>
+            <p>6502-7327 | 254-7747 | 6373-2455</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="ph ph-clock"></i>
+          <div>
+            <strong>Horarios</strong>
+            <p>Lunes a Sábado: 7:00 am - 7:00 pm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form glass-card highlight-card">
+        <h3><span class="gradient-text">Agendar</span> tu visita</h3>
+        <form id="appointment-form">
+          <div class="form-group">
+            <label for="name">Nombre Completo</label>
+            <input type="text" id="name" placeholder="Ej. Juan Pérez" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Teléfono / WhatsApp</label>
+            <input type="tel" id="phone" placeholder="Ej. +507 6000-0000" required>
+          </div>
+          <div class="form-group">
+            <label for="service">Especialidad Requerida</label>
+            <select id="service" required>
+              <option value="">Seleccione especialidad</option>
+              <option value="ginecologia">Ginecología</option>
+              <option value="pediatria">Pediatría</option>
+              <option value="ultrasonido">Ultrasonidos</option>
+              <option value="medicina-general">Medicina General</option>
+              <option value="rayos-x">Rayos X</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensaje Adicional</label>
+            <textarea id="message" rows="3" placeholder="¿En qué podemos ayudarte?"></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-100">Solicitar Cita <i class="ph ph-paper-plane-tilt"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Width Map Section -->
+  <section class="full-map-section">
+    <div id="map"></div>
+  </section>
+
+  <!-- Bottom Moving Banner -->
+  <div class="marquee-container bottom">
+    <div class="marquee-content">
+      <span>Cuidado de Excelsitud</span> • <span>Tu Salud es Prioridad</span> • <span>Especialistas Certificados</span> • <span>Atención con Amor</span> • <span>Tecnología de Punta</span> • 
+      <span>Cuidado de Excelsitud</span> • <span>Tu Salud es Prioridad</span> • <span>Especialistas Certificados</span> • <span>Atención con Amor</span> • <span>Tecnología de Punta</span> • 
+    </div>
+  </div>
+
+  <footer class="glass-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h2 class="gradient-text">Clínica Princess</h2>
+        <p>RAYOS X, Ultrasonidos, Ginecología, Pediatría y más.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" aria-label="Facebook" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
+          <a href="#" aria-label="WhatsApp" title="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Nosotros</h4>
+        <ul>
+          <li><a href="nosotros.html">Dra. María Rodríguez</a></li>
+          <li><a href="mision.html">Misión y Visión</a></li>
+          <li><a href="especialidades.html">Nuestros Servicios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="terminos.html">Términos</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Clínica Princess. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Toolbar -->
+  <div class="mobile-toolbar">
+    <a href="https://wa.me/50765027327" class="wa-fab" target="_blank" rel="noopener" title="Contactar por WhatsApp">
+      <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+    <button class="menu-fab" id="mobile-menu-trigger" title="Abrir Menú">
+      <i class="ph ph-list"></i>
+    </button>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
